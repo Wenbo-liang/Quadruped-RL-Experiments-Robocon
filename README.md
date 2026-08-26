@@ -133,8 +133,6 @@ Forked components retain their original licenses. See file headers for details.
 
 ## Acknowledgments
 
-##  项目声明与致谢 (Acknowledgments)
-
 本项目基于开源强化学习与机器人仿真框架进行二次开发与消融实验：
 - **mjlab 核心框架**: 感谢 [mjlab](https://github.com/mujocolab/mjlab) 团队提供的基于 MuJoCo Warp 的 GPU 加速机器人学习框架。
 - **底层算法支持**: 项目使用的 PPO 算法与部分底层逻辑参考了 ETH Zurich (Robotic Systems Lab) 的 [rsl_rl](https://github.com/leggedrobotics/rsl_rl)。
