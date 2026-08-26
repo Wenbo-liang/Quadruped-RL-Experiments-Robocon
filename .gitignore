@@ -1,0 +1,38 @@
+wandb/
+logs/
+onnx/
+videos/
+__pycache__/
+MUJOCO_LOG.TXT
+debug.py
+.vscode/
+*.ipynb_checkpoints/
+motions/
+*_rerun*
+artifacts/
+.venv/
+render_robots.py
+benchmark_results/
+
+# Documentation outputs.
+**/_build/*
+**/generated/*
+
+# 强化学习运行生成的日志与权重文件
+runs/
+logs/
+*.pt
+*.tfevents.*
+
+# 视频与图片产物
+*.mp4
+*.png
+*.jpg
+figures/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+
+# 操作系统自动生成文件
+.DS_Store
