@@ -133,9 +133,12 @@ Forked components retain their original licenses. See file headers for details.
 
 ## Acknowledgments
 
-mjlab wouldn't exist without the excellent work of the Isaac Lab team, whose API
-design and abstractions mjlab builds upon.
+##  项目声明与致谢 (Acknowledgments)
 
-Thanks to the MuJoCo Warp team — especially Erik Frey and Taylor Howell — for
-answering our questions, giving helpful feedback, and implementing features
-based on our requests countless times.
+本项目基于开源强化学习与机器人仿真框架进行二次开发与消融实验：
+- **mjlab 核心框架**: 感谢 [mjlab](https://github.com/mujocolab/mjlab) 团队提供的基于 MuJoCo Warp 的 GPU 加速机器人学习框架。
+- **底层算法支持**: 项目使用的 PPO 算法与部分底层逻辑参考了 ETH Zurich (Robotic Systems Lab) 的 [rsl_rl](https://github.com/leggedrobotics/rsl_rl)。
+- **资产与模型**: 项目中的机器人模型资产（如 `mybot_v3`）基于四川大学川山甲ROBOCON战队内部开发与开源规范适配。
+
+本项目仅用于学术研究、强化学习控制原理探索及个人学习报告。
+
